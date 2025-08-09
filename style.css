@@ -108,3 +108,30 @@ footer a:hover {
     text-decoration: underline;
     color: var(--azul-claro);
 }
+
+/* =============================================== */
+/* ESTILOS PARA DISPOSITIVOS MÓVEIS (RESPONSIVO) */
+/* =============================================== */
+
+@media (max-width: 600px) {
+
+    /* Diminui o padding do container principal para dar mais espaço */
+    .container {
+        padding: 30px 20px; /* Menos padding nas laterais */
+    }
+
+    /* Ajusta o tamanho da fonte dos títulos */
+    h1 {
+        font-size: 2em; /* Um pouco menor que o original 2.5em */
+    }
+
+    h2 {
+        font-size: 1.1em; /* Um pouco menor que o original 1.2em */
+    }
+
+    /* A principal correção: ajusta o botão */
+    .botao {
+        padding: 15px 20px; /* Diminui o padding lateral de 30px para 20px */
+        font-size: 1em;     /* Diminui um pouco a fonte do botão */
+    }
+}
