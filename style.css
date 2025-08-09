@@ -1,0 +1,110 @@
+/* Definindo a paleta de cores para fácil reutilização */
+:root {
+    --azul-escuro: #0d1b2a;
+    --azul-marinho: #1b263b;
+    --azul-medio: #415a77;
+    --azul-claro: #778da9;
+    --branco: #FFFFFF;
+    --preto: #121212;
+}
+
+/* Estilos Globais */
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--azul-escuro);
+    color: var(--branco);
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Container Principal */
+.container {
+    background-color: var(--azul-marinho);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    max-width: 600px;
+    text-align: center;
+}
+
+/* Foto de Perfil */
+.foto-container {
+    margin-bottom: 20px;
+}
+
+.foto-perfil {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%; /* Deixa a imagem redonda */
+    border: 5px solid var(--azul-medio);
+    object-fit: cover; /* Garante que a foto não fique distorcida */
+}
+
+/* Textos */
+h1 {
+    font-size: 2.5em;
+    color: var(--branco);
+    margin: 10px 0 5px 0;
+}
+
+h2 {
+    font-size: 1.2em;
+    color: var(--azul-claro);
+    font-weight: normal;
+    margin: 0 0 30px 0;
+}
+
+.sobre p {
+    font-size: 1.1em;
+    line-height: 1.6;
+    color: var(--branco);
+}
+
+/* Botão de Currículo */
+.curriculo {
+    margin: 30px 0;
+}
+
+.botao {
+    background-color: var(--azul-medio);
+    color: var(--branco);
+    padding: 15px 30px;
+    text-decoration: none;
+    font-size: 1.1em;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.botao:hover {
+    background-color: var(--azul-claro);
+    transform: translateY(-2px); /* Efeito de levantar o botão */
+}
+
+/* Rodapé */
+footer {
+    margin-top: 30px;
+    border-top: 1px solid var(--azul-medio);
+    padding-top: 20px;
+}
+
+footer p {
+    margin: 0 0 10px 0;
+    color: var(--azul-claro);
+}
+
+footer a {
+    color: var(--branco);
+    text-decoration: none;
+    margin: 0 10px;
+    transition: color 0.3s ease;
+}
+
+footer a:hover {
+    text-decoration: underline;
+    color: var(--azul-claro);
+}
